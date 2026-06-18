@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legendas-pro"
+version = "1.0.0"
+description = "Agente revisor de legendas SRT em espanhol (fluxo CapCut)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["srt", "subtitles", "spanish", "capcut", "legendas"]
+
+# O núcleo usa apenas a biblioteca padrão. O modo LLM (opcional) também:
+# fala com OpenAI/Anthropic via urllib, então não há dependências externas.
+dependencies = []
+
+[project.scripts]
+legendas-pro = "legendas_pro.cli:main"
+
+[tool.setuptools]
+packages = ["legendas_pro"]
+
+[tool.setuptools.package-data]
+legendas_pro = ["config/*.txt"]

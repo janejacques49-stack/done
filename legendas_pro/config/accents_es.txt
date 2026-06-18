@@ -1,0 +1,78 @@
+# RESTAURAÇÃO DE ACENTOS (ES) — lista conservadora
+# Formato: forma_sem_acento = forma_com_acento
+# Só inclua palavras cuja forma SEM acento NÃO seja outra palavra válida do
+# espanhol (para não trocar errado). A capitalização é preservada.
+# Palavras ambíguas (esta/está, si/sí, tu/tú, el/él, como/cómo, que/qué,
+# solo/sólo, mi/mí, te/té) NÃO entram aqui de propósito.
+
+# ---------- Advérbios / conectores ----------
+tambien = también
+aqui = aquí
+ahi = ahí
+alli = allí
+aca = acá
+alla = allá
+asi = así
+despues = después
+ademas = además
+quizas = quizás
+adios = adiós
+jamas = jamás
+atras = atrás
+detras = detrás
+mas = más
+
+# ---------- Determinantes / verbos sem ambiguidade ----------
+ningun = ningún
+algun = algún
+estan = están
+estaran = estarán
+estara = estará
+seran = serán
+sera = será
+haran = harán
+hara = hará
+estabamos = estábamos
+
+# ---------- Adjetivos / substantivos comuns ----------
+facil = fácil
+dificil = difícil
+util = útil
+rapido = rápido
+rapida = rápida
+ultimo = último
+ultima = última
+proximo = próximo
+proxima = próxima
+basico = básico
+basica = básica
+tecnica = técnica
+tecnicas = técnicas
+metodo = método
+pagina = página
+numero = número
+maquina = máquina
+liquido = líquido
+plastico = plástico
+espatula = espátula
+minimo = mínimo
+maximo = máximo
+centimetro = centímetro
+centimetros = centímetros
+
+# ---------- Substantivos terminados em -ção -> -ción ----------
+atencion = atención
+informacion = información
+decoracion = decoración
+preparacion = preparación
+aplicacion = aplicación
+solucion = solución
+seccion = sección
+posicion = posición
+presion = presión
+proteccion = protección
+direccion = dirección
+opcion = opción
+funcion = función
+accion = acción
+reaccion = reacción

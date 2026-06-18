@@ -1,0 +1,20 @@
+# GLOSSÁRIO ES (padronização de termos no espanhol já transcrito)
+# Formato: variante_que_aparece = forma_preferida
+# Aplicado por padrão. É seguro: troca apenas as variantes listadas aqui.
+# A capitalização original é preservada (ex.: "Portavela" -> "Portavelas").
+# Adicione aqui os termos que o curso deve usar de forma consistente.
+
+# ---------- Português que costuma vazar para o espanhol ----------
+gesso = yeso
+porta-vela = portavelas
+porta-velas = portavelas
+porta vela = portavelas
+porta velas = portavelas
+
+# ---------- Padronização de grafia ----------
+yeso paris = yeso de París
+
+# ---------- Exemplos (descomente/edite conforme suas aulas) ----------
+# vaso de vela = portavelas
+# pavío = mecha
+# fragancía = fragancia
