@@ -1,0 +1,76 @@
+# GLOSSÁRIO PT -> ES  (curso de gesso / velas aromáticas)
+# Espanhol LATINO (tratamento "ustedes").
+# Formato: termo em português = termo fixo em espanhol
+# Usado como CONTEXTO do agente LLM e, com a flag --corrigir-portugues,
+# para trocar palavras em português que vazaram para o áudio em espanhol.
+# Termos ambíguos (válidos também em espanhol) são ignorados nessa troca.
+# Acrescente termos novos conforme aparecerem nas outras aulas.
+
+# ---------- MATERIAIS / PRODUTO ----------
+gesso = yeso
+gesso cerâmico = yeso cerámico
+gesso tradicional = yeso tradicional
+pó cerâmico = polvo cerámico
+pó de gesso = polvo de yeso
+pó = polvo
+pigmento em pó = pigmento en polvo
+corante = colorante
+massa = mezcla
+copo de vela = portavelas
+porta-vela = portavelas
+porta-velas = portavelas
+peça = pieza
+molde = molde
+forma = molde
+vela = vela
+cera = cera
+pavio = mecha
+mecha = mecha
+sabão = jabón
+
+# ---------- AROMAS / ACABAMENTO ----------
+fragrância = fragancia
+aroma = aroma
+essência = esencia
+perfumar = perfumar
+perfume = perfume
+spray de retoque = spray de retoque
+selador = sellador
+selar = sellar
+brilhante = brillante
+semibrilhante = semibrillante
+fosco = mate
+acabamento = acabado
+camada = capa
+tom = tono
+
+# ---------- FERRAMENTAS / PROCESSO ----------
+pistola de ar quente = pistola de calor
+secador = secador
+palito = palillo
+desenformar = desmoldar
+desinformar = desmoldar
+lixar = lijar
+endireitar = enderezar
+misturar = mezclar
+mexer = remover
+despejar = verter
+verter = verter
+secar = secar
+esfriar = enfriarse
+endurecer = endurecer
+bolha = burbuja
+bolha de ar = burbuja de aire
+borbulha = burbuja
+líquido = líquido
+resistente = resistente
+retocar = retocar
+
+# ---------- CURSO / DIDÁTICA ----------
+aula = clase
+videoaula = videolección
+curso = curso
+passo a passo = paso a paso
+detalhe = detalle
+detalhes = detalles
+material em PDF = material en PDF

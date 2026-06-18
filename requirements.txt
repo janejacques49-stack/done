@@ -1,0 +1,5 @@
+# legendas-pro não tem dependências externas: usa apenas a biblioteca
+# padrão do Python (>= 3.8). Este arquivo existe para documentar isso.
+#
+# Modo LLM (opcional): defina a variável de ambiente OPENAI_API_KEY ou
+# ANTHROPIC_API_KEY. A chamada HTTP é feita com urllib (stdlib), sem SDK.
